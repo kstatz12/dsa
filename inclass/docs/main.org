@@ -1,0 +1,20 @@
+* Algorithms
+
+
+** What is an Algorithm?
+#+BEGIN_SRC csharp
+public string Echo(string value)
+{
+    return value;
+}
+#+END_SRC
+
+#+BEGIN_SRC csharp
+public string Truncate(string value, int maxLength)
+{
+    if(value.Length <= maxLength)
+    {
+
+    }
+}
+#+END_SRC

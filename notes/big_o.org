@@ -1,0 +1,45 @@
+#+title: Big O
+* Big O Complexity
+** Types
+*** Linear
+**** Essential Data Structures
+***** Arrays
+Arrays are fixed length, homotyped data structures
+          #+BEGIN_SRC csharp
+int[] arry = new int[10];
+#+END_SRC
+
+#+BEGIN_SRC c
+int *array = (int *)malloc(sizeof(int) * 10);
+printf("%d\n", array);
+
+// base adddress + (i * sizeof(int));
+for (int i = 0; i < 10; i++) {
+    printf("%d", &array[i]);
+    printf("\n");
+}
+#+END_SRC
+
+Accessing the index of the array is accomplished by adding an offset (index + datatype size) to a base address's pointer.
+****** For Loop Access
+        #+BEGIN_SRC csharp
+        for(int i = 0; i < length; i++)
+        {
+            array[i];
+        }
+
+        //DANGER
+        for(int i = 0; i < length; i++)
+        {
+            if(array[i] == array[i + 1]) // might (probably will) go past the end of the array
+            {
+                
+            }
+        }
+        #+END_SRC 
+
+        
+****** While Loops
+
+*** Exponential
+*** Logari
